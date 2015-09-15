@@ -1,3 +1,5 @@
 .idea/
 assets/
 runtime/
+config.bat
+node_modules
